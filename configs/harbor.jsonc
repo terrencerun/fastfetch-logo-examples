@@ -1,0 +1,21 @@
+{
+  "logo": {
+    "type": "data",
+    "source": "$1      ^\n$1     /_\\\n$2  -- $1|$2*$1|$2 --\n$1    _|_|_\n$1     / \\\n$1    / $2o$1 \\\n$1   /  _  \\\n$3~~$1/__|_|__\\$3~~",
+    "color": {
+      "1": "#9ED6FF",
+      "2": "#FFD166",
+      "3": "#69E6BE"
+    },
+    "padding": {
+      "right": 3
+    }
+  },
+  "modules": [
+    "os",
+    "kernel",
+    "shell",
+    "terminal",
+    "uptime"
+  ]
+}

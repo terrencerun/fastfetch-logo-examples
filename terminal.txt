@@ -1,0 +1,20 @@
+$ fastfetch --version
+fastfetch 2.72.0 (x86_64)
+$ fastfetch --config ./configs/harbor.jsonc --pipe false --show-errors
+      ^         OS: [hidden]
+     /_\        Kernel: [hidden]
+  -- |*| --     Shell: [hidden]
+    _|_|_       Terminal: [hidden]
+     / \        Uptime: [hidden]
+    / o \
+   /  _  \
+~~/__|_|__\~~
+$ fastfetch --config ./configs/harbor.jsonc --pipe false --show-errors --logo-type file-raw --logo ./logos/harbor.txt
+      ^         OS: [hidden]
+     /_\        Kernel: [hidden]
+  -- |*| --     Shell: [hidden]
+    _|_|_       Terminal: [hidden]
+     / \        Uptime: [hidden]
+    / o \
+   /  _  \
+~~/__|_|__\~~
